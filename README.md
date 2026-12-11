@@ -6,7 +6,7 @@ This application features a modern, responsive layout styled with Bootstrap 5 an
 
 ---
 
-## 🌟 Key Features
+## 🌟 Key Feature
 
 ### 👤 User Auth
 * **Secure Auth:** Secure user signup and login utilizing session-based authentication and password hashing with `bcryptjs`.
